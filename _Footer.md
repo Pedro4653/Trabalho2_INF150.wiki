@@ -1,1 +1,1 @@
-![Porta_nor00](https://drive.google.com/file/d/1N1LGIh_LtjIsBf1KxuCnaJ2reFua8vqa/view?usp=share_link)
+![](file:///C:/Users/pedro/Downloads/trabalho_2_INF150/Porta_Nor00)
