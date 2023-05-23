@@ -1,1 +1,0 @@
-![](file:///C:/Users/pedro/Downloads/trabalho_2_INF150/Porta_Nor00)
